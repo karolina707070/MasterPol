@@ -19,5 +19,10 @@ from django.urls import path
 from poll import views
 
 urlpatterns = [
-    path('', views.spisok),
+    path('spisok/', views.spisok, name='spisok'),
+    path('history/<int:partner_id>/', views.history, name='history'),
+    path('forma/', views.forma, name='forma_add'),
+    path('forma/<int:partner_id>/', views.forma, name='forma_edit'),
+    path('', views.glav, name='glav')
 ]
+

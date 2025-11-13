@@ -2,7 +2,14 @@ from django.db import models
 
 # Таблица Типы Партнеров
 class PartnerType(models.Model):
-    name = models.CharField(max_length=50, unique=True)
+    name = models.CharField(max_length=100, verbose_name="Название типа")
+
+    def __str__(self):
+        return self.name
+
+    class Meta:
+        verbose_name = "Тип партнера"
+        verbose_name_plural = "Типы партнеров"
 
 # Таблица Организации
 
